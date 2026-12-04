@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+tts/*.mp3
+tts/*.wav
+demo/tts/*.mp3
+demo/tts/*.wav
+segments/
+demo_video.mp4
+demo/assemble.log
